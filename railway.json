@@ -1,0 +1,10 @@
+{
+  "spec": {
+    "type": "heroku",
+    "buildpacks": [
+      {
+        "url": "heroku/nodejs"
+      }
+    ]
+  }
+}
